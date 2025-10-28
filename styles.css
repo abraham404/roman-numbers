@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra horizontal */
+    align-items: center;     /* centra vertical */
+    height: 100vh;
+    background-color:  #242424;           /* ocupa toda la altura de la ventana */
+}
+
+#input-number{
+    width:  250px;
+    height: 35px;
+    font-size: 25px;
+    
+}
+
+#show-roman {
+  display: flex;              /* bloque flexible */
+  width: 200px;                /* ancho fijo */
+  height: 40px;
+  margin-top: 30px;               /* opcional: altura fija */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #ccc;
+  font-size: 24px;
+  box-sizing: border-box;     /* mantiene tamaño consistente */
+  color: white;
+  transition: opacity 0.4s ease-in; /* controla la velocidad del fade */
+  opacity: 0; /* Inicialmente invisible si quieres que aparezca desde cero */
+  transition: opacity 0.5s;
+}
